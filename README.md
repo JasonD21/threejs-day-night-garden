@@ -16,7 +16,7 @@ Three.js · JavaScript · HTML/CSS
 ```bash
 git clone https://github.com/JasonD21/threejs-day-night-garden.git
 cd threejs-day-night-garden
-[FILL IN: how it actually runs — `npx serve`, open index.html, npm install && npm run dev?]
+open index.html
 ```
 
 ## Context
